@@ -1,1 +1,1 @@
-Aby zobaczyć listę psów należy być zalogowanym, a następnie wejść w przycisk "Dogs", po czym pokaże się lista wszystkich dodanych zwierząt, razem z ich danymi i danymi kontaktowymi do właściciela.
+Aby zobaczyć listę psów należy być zalogowanym, a następnie wejść w przycisk "Dog list", po czym pokaże się lista wszystkich dodanych zwierząt, razem z ich danymi i danymi kontaktowymi do właściciela.
